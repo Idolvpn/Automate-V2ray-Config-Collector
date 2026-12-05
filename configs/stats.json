@@ -1,19 +1,22 @@
 {
   "total": 15,
   "by_protocol": {
-    "ss": 2,
-    "vmess": 10,
-    "vless": 3
+    "ss": 1,
+    "vmess": 11,
+    "trojan": 1,
+    "vless": 2
   },
   "by_country": {
-    "US": 15
+    "US": 14,
+    "CA": 1
   },
-  "avg_latency_ms": 704.5,
-  "updated_at": "2026-12-05T13:00:28.252302+00:00",
+  "avg_latency_ms": 693.7,
+  "updated_at": "2026-12-05T21:45:57.934677+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
     "ss.txt",
+    "trojan.txt",
     "vless.txt",
     "vmess.txt"
   ],
