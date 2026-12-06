@@ -1,1 +1,1 @@
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@23.227.38.99:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#CA%20%7C%2023.227.38.99%20%7C%20474ms
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@23.227.38.99:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#CA%20%7C%2023.227.38.99%20%7C%201819ms
