@@ -1,22 +1,28 @@
 {
-  "total": 7,
+  "total": 17,
   "by_protocol": {
-    "vmess": 7
+    "reality": 2,
+    "vmess": 14,
+    "vless": 1
   },
   "by_country": {
-    "US": 7
+    "US": 16,
+    "UN": 1
   },
-  "avg_latency_ms": 3192.1,
-  "updated_at": "2026-12-12T09:14:04.682655+00:00",
+  "avg_latency_ms": 683.5,
+  "updated_at": "2026-12-13T01:51:30.472120+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
+    "reality.txt",
+    "vless.txt",
     "vmess.txt"
   ],
   "country_files": [
     "country_US.txt"
   ],
   "network_files": [
+    "network_tcp.txt",
     "network_ws.txt"
   ]
 }
