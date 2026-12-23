@@ -1,2 +1,0 @@
-vless://9955847f-fa71-4179-8123-1a30c275f51a@104.17.129.181:8443?&security=tls&fp=random&packet-encoding=xudp&alpn=http%2F1.1&sni=uk.safebridge.ir&type=ws&headerType=none&host=uk.safebridge.ir&path=%2F#US%20%7C%20104.17.129.181%20%7C%202396ms
-vless://9955847f-fa71-4179-8123-1a30c275f51a@162.159.128.248:8443?&security=tls&fp=random&packet-encoding=xudp&alpn=http%2F1.1&sni=uk.safebridge.ir&type=ws&headerType=none&host=uk.safebridge.ir&path=%2F#CA%20%7C%20162.159.128.248%20%7C%204066ms
