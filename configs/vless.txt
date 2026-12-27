@@ -1,1 +1,1 @@
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@imaginary-warren.video-streams.org:443?&security=tls&fp=chrome&sni=imaginary-warren.video-streams.org&type=ws&headerType=none&host=imaginary-warren.video-streams.org&path=%2Fws#UN%20%7C%20imaginary-warren.video-streams.org%20%7C%20317ms
+vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?#GB%20%7C%2057.129.131.200%20%7C%20171ms
