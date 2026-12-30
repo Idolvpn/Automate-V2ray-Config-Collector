@@ -1,0 +1,2 @@
+vless://1bcc3093-5dc5-45a1-becc-4bf133cb1267@104.21.46.87:443?&security=tls&fp=chrome&alpn=h3&sni=lunex.zonexbest.xyz&type=ws&headerType=none&host=lunex.zonexbest.xyz&path=%2FLunex#US%20%7C%20104.21.46.87%20%7C%20480ms
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?&security=tls&fp=edge&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=tyxyws%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512#US%20%7C%20104.21.70.21%20%7C%20759ms
